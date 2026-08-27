@@ -31,7 +31,7 @@ export const HeroSection = () => {
                         className="inline-flex w-fit px-4 py-2 text-sm sm:text-lg md:text-xl font-medium shadow-lg border border-[var(--border)] rounded-2xl mb-4"
                         style={{ fontFamily: '"Noto Sans Phags Pa", sans-serif' }}
                     >
-                        An aspiring full-stack web & mobile developer
+                        Aspiring Full Stack Web & Mobile Developer
                     </p>
 
                     <h3

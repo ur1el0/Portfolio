@@ -61,10 +61,10 @@ export const AboutSection = () => {
             <div className="flex flex-col gap-8 items-center">
                 <div className="text-left max-w-3xl mx-auto text-lg text-[var(--muted)]">
                     <p className="mt-4 mb-6 text-xl font-semibold leading-relaxed text-[var(--text)]">
-                        I'm Roosc Zaño, a 4th year IT student who aspires to be a full-stack web and mobile developer.
+                        I'm Roosc Zaño, a Full Stack Developer and 4th-year Information Technology student specializing in web and mobile development.
                     </p>
                     <p className="mt-8 mb-4 text-xl font-semibold leading-relaxed text-[var(--text)]">
-                        With a background in Information Technology specializing in web and mobile development, I have experience in various programming languages and frameworks, including Node.js, ASP.NET Core, React, Kotlin, and Django. I am currently learning TypeScript, Supabase, Firebase, and Swift to further expand my full-stack development capabilities.
+                        I have experience building robust applications using various languages and frameworks, including React, Django, Node.js, .NET Core, Kotlin, and Flutter. My professional goal is to create scalable, user-centric software solutions. I am constantly expanding my technical skill set and am currently learning TypeScript, Supabase, Firebase, and Swift.
                     </p>
                 </div>
 
